@@ -11,5 +11,5 @@ class Lotofacil:
         numeros.sort()
         print(f'Os números sorteados da Lotofácil são: {numeros}')
 
-loto = Lotofacil()
-loto.sortear_jogo()
+meu_palpite = Lotofacil()
+print(meu_palpite.sortear_jogo())
